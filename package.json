@@ -1,0 +1,21 @@
+{
+  "name": "shortner.js",
+  "version": "1.0.0",
+  "description": "A URL Shortener simple yet useful",
+  "main": "redirect.js",
+  "scripts": {
+    "start": "node redirect.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["url", "shortener", "redirect", "redis"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.1",
+    "redis": "^4.7.0",
+    "date-fns": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
